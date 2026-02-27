@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "5437568202",
+    "project_id": "asya-store-2101-eb0c4",
+    "storage_bucket": "asya-store-2101-eb0c4.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:5437568202:android:b1529750093d97befc3033",
+        "android_client_info": {
+          "package_name": "com.asya.asya_store"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDeR3Zewsi1eFqFb8--Za3GcR0k--gCs8E"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
